@@ -1,0 +1,83 @@
+﻿Kadr 1.0.0 — Screenshots for Windows
+English / Русский ниже
+
+Run Kadr-Setup-1.0.0.exe on Windows 10 or 11 x64 with .NET Framework 4.8.
+Exit Kadr from the tray before updating. Setup remembers the previous
+installation folder. Sign-in startup and a desktop shortcut are optional.
+For the portable build, extract the entire ZIP and run Kadr.exe.
+
+Press PrintScreen and drag to select an area. If the shortcut is already
+in use, open Settings and choose Ctrl+Shift+S or Ctrl+Alt+S instead.
+Choose English or Русский under Settings → Language and click Save.
+
+Ctrl+C or Enter copies the result. Ctrl+S opens Save As. Ctrl+Shift+S
+in the editor saves to the last folder. Ctrl+Z undoes and Ctrl+Y redoes.
+Ctrl+D pins the image. Ctrl+P prints. F1 opens keyboard shortcuts.
+Press X to redact, then M to change modes. Use Cover for private text.
+Blur and pixelation can leave information readable.
+Esc dismisses a panel or closes the editor. On the home screen it hides
+Kadr in the system tray. To quit, choose Exit in the tray menu.
+
+Screenshots are processed locally. The default save folder is Pictures\Kadr.
+Both editions store settings in %LOCALAPPDATA%\LocalShot\settings.json
+for compatibility with earlier builds. Uninstalling keeps settings and images.
+
+Kadr 1.0.0 — скриншоты для Windows
+
+УСТАНОВКА
+
+Запустите Kadr-Setup-1.0.0.exe. Если уже запущен LocalShot или Kadr,
+сначала закройте программу через «Выход» в меню значка в трее.
+Kadr обновляет установленный LocalShot в прежней папке. Удалять его заранее
+не нужно. Для переносимых копий обновление вручную.
+
+При установке можно выбрать два параметра.
+
+• «Запускать Kadr при входе в Windows» — отмечен по умолчанию.
+  Снимите галочку, если автозапуск не нужен.
+• «Создать ярлык на рабочем столе» — необязательный ярлык.
+
+Программа устанавливается для текущего пользователя, без запроса прав
+администратора. При первой установке используется папка
+%LOCALAPPDATA%\Programs\Kadr
+
+После установки Kadr появится в меню «Пуск» и в списке установленных
+приложений Windows. Завершить установку можно с запуском программы.
+
+АВТОЗАПУСК
+
+При входе в Windows программа запускается в трее, без главного окна.
+Горячая клавиша сразу доступна. Двойной клик по значку открывает окно.
+Обычный запуск ярлыком также открывает главное окно.
+Чтобы изменить выбранную галочку позже, повторно запустите установщик.
+Он запомнит предыдущий выбор. Windows также позволяет отключить
+Kadr в разделе «Приложения → Автозагрузка».
+
+УДАЛЕНИЕ
+
+Удалить программу можно через «Параметры → Приложения → Установленные
+приложения → Kadr → Удалить». Если она запущена, сначала выйдите из трея.
+Удаляются файлы программы, её ярлыки и запись автозапуска.
+Сохранённые скриншоты и пользовательские настройки остаются.
+
+БЫСТРЫЙ СТАРТ
+
+В настройках можно выбрать язык и цвет интерфейса. Нажмите «Сохранить».
+Ctrl+O в главном окне открывает изображение. Esc сворачивает окно в трей.
+PrintScreen — новый скриншот по умолчанию. Выделите область мышью.
+Ctrl+C / Enter — скопировать и закрыть, Ctrl+S — сохранить как.
+В редакторе Ctrl+Shift+S быстро сохраняет в последнюю папку.
+Ctrl+Z — отменить, Ctrl+Y — повторить. Esc закрывает панели или редактор.
+X / значок щита — скрыть личные данные. Доступны закраска, размытие, пиксели.
+M переключает режим скрытия. Колесо меняет силу размытия/пикселизации.
+Для конфиденциального текста используйте сплошную закраску.
+Ctrl+D закрепляет снимок, Ctrl+P открывает печать, F1 показывает подсказку.
+
+Доступные сочетания — PrintScreen, Ctrl+Shift+S или Ctrl+Alt+S.
+Ранее сохранённая комбинация сохраняется при обновлении.
+Не назначайте одну клавишу одновременно Kadr и другому приложению.
+
+Настройки хранятся в %LOCALAPPDATA%\LocalShot\settings.json.
+По умолчанию снимки находятся в папке «Изображения\Kadr».
+Скриншоты обрабатываются локально. Загрузка на сервер отсутствует.
+Требования: Windows 10/11 x64 и .NET Framework 4.8.

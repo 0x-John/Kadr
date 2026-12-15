@@ -1,0 +1,11 @@
+dist/
+dist-installer/
+bin/
+obj/
+.vs/
+*.user
+*.log
+*.pdb
+*.exe
+*.zip
+settings.json
